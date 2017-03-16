@@ -15,3 +15,4 @@
 * 1x MK8 Drive Gear (Or E3D Hobbgoblin)
 * 1x PC4-M6 Pneumatic Coupler
 * 1x E3D Groove Mount Adapter (Bowden)
+* 1x 1.2mm Wire Spring - ([Aliexpress](https://www.aliexpress.com/wholesale?ltype=wholesale&d=y&origin=y&isViewCP=y&catId=200138006&initiative_id=AS_20170316123235&SearchText=extruder+spring+1.2mm&blanktest=0&tc=af))
