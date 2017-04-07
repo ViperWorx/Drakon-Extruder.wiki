@@ -13,6 +13,10 @@
 * 3x M3 Nut
 * 2x M3 Washer (Idler arm bearing packing)
 * 1x MK8 Drive Gear (Or E3D Hobbgoblin)
-* 1x PC4-M6 Pneumatic Coupler (Bowden, optional, only if not using groove mount adaptor)
-* 1x E3D Groove Mount Adapter (Bowden, optional, recommended over PC4-M6)
 * 1x 1.2mm Wire Spring - ([Aliexpress](https://www.aliexpress.com/wholesale?ltype=wholesale&d=y&origin=y&isViewCP=y&catId=200138006&initiative_id=AS_20170316123235&SearchText=extruder+spring+1.2mm&blanktest=0&tc=af))
+
+### Optional Bowden Couplers - Only one needed
+* PC4-M6 Pneumatic Coupler - Least easy to use, requires to be drilled out to allow tube to slide through
+* PC4-10 Pneumatic Coupler - 10mm Threaded adaptor - No drilling out needed
+* E3D Threaded Bowden Coupling ([E3D](http://e3d-online.com/E3D-v6/Spares/Threaded-Bowden-Coupling-1.75mm-Filament)) - Middle ground between the Pnuematic couplers, requires adaptor but cheaper than the Groove Mount adaptor.   
+* E3D Groove Mount Adapter - Easiest option, requires no adaptor
