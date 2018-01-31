@@ -11,7 +11,6 @@
 * 3x M3x16 Socket Cap Bolt (Optional, only if using Bowden frame mount)
 * 1x M5 Lock Nut
 * 3x M3 Nut
-* 2x M3 Washer (Idler arm bearing packing)
 * 1x MK8 Drive Gear (Or E3D Hobbgoblin)
 * 1x 1.2mm Wire Spring - ([Aliexpress](https://www.aliexpress.com/wholesale?ltype=wholesale&d=y&origin=y&isViewCP=y&catId=200138006&initiative_id=AS_20170316123235&SearchText=extruder+spring+1.2mm&blanktest=0&tc=af))
 
