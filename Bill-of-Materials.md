@@ -4,7 +4,8 @@
 
 ### Fastners & Hardware
 * 3x M3x30 Socket Cap Bolt
-* 1x M4x20 Socket Cap Bolt
+* 1x M4x20 Socket Cap 
+* 1x M4 Nut
 * 1x M5x40 Hex Head Bolt
 * 1x M3x10 Socket Cap Bolt
 * 4x M3x12 Socket Cap Bolt (3 May need to be longer depending on your Mount)
