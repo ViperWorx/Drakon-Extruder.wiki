@@ -19,4 +19,4 @@
 * PC4-M6 Pneumatic Coupler - Least easy to use, requires to be drilled out to allow tube to slide through
 * PC4-10 Pneumatic Coupler - 10mm Threaded adaptor - No drilling out needed
 * [E3D Threaded Bowden Coupling](https://e3d-online.com/threaded-bowden-coupling) - Middle ground between the Pnuematic couplers, requires adaptor but cheaper than the Groove Mount adaptor.   
-* E3D Groove Mount Adapter - Easiest option, requires no adaptor
+* [E3D Groove Mount Adapter](https://e3d-online.com/bowden-adaptor-1-75mm-filament) - Easiest option, requires no adaptor
